@@ -21,9 +21,12 @@ menu:
     - name: Docs
       pageRef: /docs
       weight: 1
+    - name: Meetups
+      url: "https://github.com/ecofunctor/meetups/discussions"
+      weight: 2
     - name: Theory
       url: "https://theory.ecofunctor.com/"
-      weight: 2
+      weight: 3
     - name: Search
       weight: 4
       params:

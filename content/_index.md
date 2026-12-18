@@ -28,6 +28,23 @@ To make it different from the capitalist approach, we have the following princip
 - collective ownership: the profit and loss are keeped mutually or distributed to the members based on collective discussion
 - self-sufficient and internal economy: the project shall not be limited to electronics or software, etc, but also extend to food, agriculture. It shall promote economic activities within the project, as opposed to modern specialization.
 
+## Meetups
+We regularly organize online/hybrid meetups in two categories: 
+- knowledge sharing: general knowledge sharing on various topics like mathematics, sociology, philosophy, and technology.
+- project discussion: specific project-related discussions and planning.
+
+
+**knowledge sharing meetups** are held regularly on Tuesdays (at fixed time) and the meeting link is open to public. It works like:
+- A topic is proposed in advance in the [knowledge sharing discussions](https://github.com/ecofunctor/meetups/discussions) on GitHub.
+- People will potentially vote on the proposed topics in the discussions(votes are only indicative).
+- Presenters decide the date and prepare the content for the meetup.
+- The meetup link will be shared in the discussions and is open to the public.
+
+
+**Project discussions** are organized as needed:
+- organized for specific projects for software, hardware, or other initiatives.
+- the discussions are usually held online and the meeting link is shared with the project members.
+
 ## Online community
 We have various online communities, you can chat on discord, left comments on youtube, or send emails. 
 - [discord](https://discord.gg/HUQMbxkDc) 
